@@ -1,6 +1,8 @@
 # NMAP
 
-## Explain the subnet and use the NMAP Command to scan the services for the whole subnet
+## SUBNET
+
+### Explain the subnet and use the NMAP Command to scan the services for the whole subnet
 
 - **SUBNET**
 
@@ -38,7 +40,9 @@
 
 
 
-## What is a firewall, and mention its types. Use the NMAP command to detect that a firewall protects the host
+## FIREWALL
+
+###  What is a firewall, and mention its types. Use the NMAP command to detect that a firewall protects the host
 
 
 
