@@ -71,11 +71,17 @@
 
   - Firewall that protects the host : `sudo nmap -sS -p 1-65535 192.168.130.128`
 
+  - For Filtered Packets : `sudo nmap -sS -T4 scanme.nmap.org`
+
 ![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/2da22414-24a4-40b9-b35e-be214cb074dd)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/14690cfa-2548-49b6-a209-aef581a9fca9)
 
 - Wireshark Capture :
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/2554267b-08c3-4cca-a7d8-7ea2e0c66b44)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/636b8b98-08e5-4e4d-bf38-dad6d3675ccd)
 
 > We can observe that the packets being dropped or rejected (TCP **RST** packets)
 
