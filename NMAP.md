@@ -166,11 +166,49 @@
 
 - `sudo nmap -sV 192.168.130.1 -oX vnanditharesult.xml`
 
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/5e7c4769-8222-45b8-b6b2-ec379e16f0fb)
+
 - `cat vnanditharesult.xml`
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/94757f79-5bdb-4a37-8e89-7ad476924808)
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/bf97a63b-073e-4d7d-a53a-ae8f573eb436)
 
 
+
+
+## OS INFO HOST
+
+### Use the NMAP command to get OS information about a host
+
+- **COMMAND**
+
+   - `sudo nmap -O <target-ip>`
+
+> `-O` ------> To Get OS Information.
+
+- `sudo nmap -sS 10.11.139.75 -O`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/5bf756b6-bcea-423c-bf6d-8b3213549008)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/057b1733-9ec9-422d-9a25-bb9262461c3c)
+
+> `Too many fingerprints match this host to give specific OS details` -----> means the probes are contradictory or too broad. 
+
+> If there are no ports responding to network traffic, **nmap** cannot effectively fingerprint the OS.
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/3c993a24-805f-42ab-9c0b-6179550358c0)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/80780e37-553c-4bf9-ac1f-ebdeb528005b)
+
+- Wireshark Capture : 
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/c629a0ad-ea63-40a6-9e88-381e5592a326)
+
+
+
+
+## PING SWEEPING
+
+### Explain ping sweeping and Perform ping sweeping using Nmap
 
 
 
