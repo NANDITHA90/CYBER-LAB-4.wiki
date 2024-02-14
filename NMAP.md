@@ -210,7 +210,90 @@
 
 ### Explain ping sweeping and Perform ping sweeping using Nmap
 
+- **COMMAND**
 
+   - `sudo nmap -sn <network address>/<CIDR>`
+
+> `-sn` -------> Performs ping scan on the target.
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/a3276c9c-fcfd-41b6-9894-caecfe1e4b76)
+
+- Wireshark Capture : 
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/cd727c19-0911-4bb0-a994-c28b244b3c5b)
+
+
+
+## WEB APP FIREWALL
+
+### What is a web application firewall? How do you use Nmap to detect a WAF? Perform WAF fingerprint detection using NMAP
+
+**(a)** **WEB APPLICATION FIREWALL**
+
+  - A Web Application Firewall (WAF) is a firewall that monitors, filters and blocks data packets as they travel to and from a website or web application.
+  - It is specifically designed to protect web applications from various types of attacks, such as cross-site scripting (XSS), SQL injection, and other vulnerabilities.
+  - A WAF can be either network-based, host-based or cloud-based and is often deployed through a reverse proxy and placed in front of one or more websites or applications.
+
+**(b)** NMAP To Detect 
+
+- COMMAND : `sudo nmap --script http-waf-detect <ipaddr> -Pn`
+
+**(c)** Perform WAF Fingerprint Detection
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/02d528b7-bccf-4ce6-9508-1245f31aec6f)
+
+
+
+
+## EXIF 
+
+### What is EXIF data? Try to find EXIF data of images on a website using NMAP NSE
+
+- **EXIF**
+
+  - EXIF ----> **Exchangeable Image File Format**.
+  - It is a **metadata** format that is embedded in image files captured by digital cameras and other devices that capture digital images.
+  - **Exif** data can also include information about the camera's make, model, the lens used, and the exposure settings, such as shutter speed, aperture, and ISO.
+
+- **COMMAND** : 
+
+  - `sudo nmap --script http-exif-spider -p80,443 192.168.130.1`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/bfcb028f-8028-45bd-8469-0794e09ef8b7)
+
+
+
+
+## SUBDOMAINS
+
+### Use NMAP NSE to find all subdomains of the website
+
+- **COMMAND**
+
+  - `sudo nmap --script dns-brute.nse <webaddress>`
+
+> `dns-brute` ---------> Enumerates subdomains and their corresponding server IP addresses.
+
+- `sudo nmap -p 80 --script dns-brute nmap.org`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/7d4b43ab-497d-4b22-bad7-322276190dea)
+
+
+
+
+## VULNERABILITY SCAN
+
+### Perform a vulnerability scan on the target host using NMAP NSE
+
+- **COMMAND**
+
+   - `sudo nmap -sV --script=vuln <target ip>`
+
+- `sudo nmap -sV --script=vuln 192.168.130.12`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/f13f82eb-4218-41e2-9a94-87fe02ea51f7)
+
+***
 
 
 
