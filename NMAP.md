@@ -26,7 +26,7 @@
 
     - `0` ------> Host Portion.
 
-- Command :
+- **COMMAND** :
 
   - To Scan the Services : `sudo nmap -A 192.168.130.0/24`
 
@@ -67,7 +67,7 @@
   - Cloud Firewalls
   - Unified Threat Management (UTM) Firewalls
 
-- Command :
+- **COMMAND** :
 
   - Firewall that protects the host : `sudo nmap -sS -p 1-65535 192.168.130.128`
 
@@ -142,7 +142,7 @@
 
 **(b)** Scan
 
-- Command :
+- **COMMAND** :
 
   - `sudo nmap vnanditha localhost`
 
@@ -154,10 +154,21 @@
 
 
 
+## O/P XML FORMAT
 
+### Use NMAP commands to export the output in XML format
 
+- **COMMAND** : 
 
+  - `sudo nmap -sV <ipaddr> -oX filename.xml`
 
+> `-oX` -------> Outputs scan in XML Format
+
+- `sudo nmap -sV 192.168.130.1 -oX vnanditharesult.xml`
+
+- `cat vnanditharesult.xml`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/94757f79-5bdb-4a37-8e89-7ad476924808)
 
 
 
