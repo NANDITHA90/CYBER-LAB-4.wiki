@@ -113,8 +113,44 @@
 
 
 
+## SCANNING
+
+### What are vertical and horizontal scanning
+
+- **Vertical Scanning**
+
+  - It is also known as service scanning
+  - Involves scanning a single host for all the open ports and services that are running on it. 
+  - This approach allows for a detailed analysis of the individual host, including the versions of services running, operating system, and other relevant information.
+
+- **Horizontal Scanning**
+  - It is also known as port scanning
+  - Involves scanning multiple hosts for a specific open port or set of ports. 
+  - This approach allows for a quick overview of the network or hosts that may have a specific service or vulnerability present.
 
 
+
+## SCAN MULTIPLE HOSTS
+
+### Use the NMAP command to scan multiple hosts. [HINT: Add hosts into a file and scan it]
+
+**(a)** Adding Hosts to the File : `/etc/hosts`
+
+> Go to the `/etc` Directory and Modify the `hosts` file.
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/82dc14c6-a9c7-4be9-87a5-e28f6aab7831)
+
+**(b)** Scan
+
+- Command :
+
+  - `sudo nmap vnanditha localhost`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/d9c0e009-e971-47c2-8a50-0c878b041924)
+
+- Wireshark Capture :
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/c2d6d74b-b733-4c6f-a082-313a91686001)
 
 
 
