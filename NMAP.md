@@ -34,7 +34,7 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/2e12600a-3780-4627-9117-930221c6efe3)
 
-- Wireshark Capture
+- Wireshark Capture :
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/f7d746ee-514b-4d60-ad94-8f436d9649cf)
 
@@ -89,6 +89,27 @@
 
 > It indicates that a firewall is **filtering** or **blocking** certain type of traffic.
 
+
+
+## RUNNING DEVICES
+
+### Use the NMAP command to scan a network and determine which devices are running
+
+- **COMMAND** 
+
+  - `sudo nmap -sn <ip>/<CIDR>`
+
+> `-sn` ------> Scanning Devices Connected to the Network
+
+ - `sudo nmap -sn 192.168.130.127/24`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/4453be4e-7631-485f-b5bc-d977e21733d6)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/0e218624-522e-41eb-92b5-772f81028e55)
+
+- Wireshark Capture :
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/4833575e-0d8e-4f09-90c5-5d38ab3973b6) 
 
 
 
