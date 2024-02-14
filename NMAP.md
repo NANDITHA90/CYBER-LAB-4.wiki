@@ -44,8 +44,42 @@
 
 ###  What is a firewall, and mention its types. Use the NMAP command to detect that a firewall protects the host
 
+- **FIREWALL**
 
+  - A firewall is software or firmware that prevents unauthorized access to a network. 
 
+  - Its purpose is to establish a barrier between your internal network and incoming traffic from external sources in order to block malicious traffic like viruses and hackers. 
+
+  - Firewalls can be implemented as software, hardware, or a combination of both. 
+
+  - They work by examining the packets of network traffic and comparing them against the set of rules or policies defined by the administrator.
+
+- Types of Firewall : 
+
+  - Packet-filtering Firewalls
+  - Proxy Firewalls
+  - Circuit-level Gateways
+  - Application-level Gateways (Proxy Firewalls)
+  - Stateful Multi-layer Inspection (SMLI) Firewalls
+  - Next-generation Firewalls (NGFW)
+  - Threat-focused NGFW
+  - Network Address Translation (NAT) Firewalls
+  - Cloud Firewalls
+  - Unified Threat Management (UTM) Firewalls
+
+- Command :
+
+  - Firewall that protects the host : `sudo nmap -sS -p 1-65535 192.168.130.128`
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/2da22414-24a4-40b9-b35e-be214cb074dd)
+
+- Wireshark Capture :
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/2554267b-08c3-4cca-a7d8-7ea2e0c66b44)
+
+> We can observe that the packets being dropped or rejected (TCP **RST** packets)
+
+> It indicates that a firewall is **filtering** or **blocking** certain type of traffic.
 
 
 
