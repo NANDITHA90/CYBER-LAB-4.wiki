@@ -77,6 +77,8 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/14690cfa-2548-49b6-a209-aef581a9fca9)
 
+> If ports are reported as **filtered**, it could indicate the presence of a **firewall** blocking access to those ports.
+
 - Wireshark Capture :
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/2554267b-08c3-4cca-a7d8-7ea2e0c66b44)
