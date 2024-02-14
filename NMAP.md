@@ -24,6 +24,10 @@
 
     - `0` ------> Host Portion.
 
+- Command :
+
+  - To Scan the Services : `sudo nmap -A 192.168.130.0/24`
+
 ![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/e9734e39-2726-4cdc-93d5-704d29160bce)
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/2e12600a-3780-4627-9117-930221c6efe3)
@@ -33,6 +37,8 @@
 ![image](https://github.com/NANDITHA90/CYBER-LAB-4/assets/85455463/f7d746ee-514b-4d60-ad94-8f436d9649cf)
 
 
+
+## What is a firewall, and mention its types. Use the NMAP command to detect that a firewall protects the host
 
 
 
